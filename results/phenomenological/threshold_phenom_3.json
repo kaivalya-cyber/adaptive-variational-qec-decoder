@@ -1,0 +1,1631 @@
+{
+  "d": 3,
+  "n_rounds": 3,
+  "n_shots": 1000,
+  "p_values": [
+    0.001,
+    0.0016681005372000592,
+    0.0027825594022071257,
+    0.004641588833612777,
+    0.007742636826811269,
+    0.01291549665014884,
+    0.021544346900318832,
+    0.03593813663804626,
+    0.05994842503189409,
+    0.1
+  ],
+  "p_meas_values": [
+    0.001,
+    0.0016681005372000592,
+    0.0027825594022071257,
+    0.004641588833612777,
+    0.007742636826811269,
+    0.01291549665014884,
+    0.021544346900318832,
+    0.03593813663804626,
+    0.05994842503189409,
+    0.1
+  ],
+  "data": [
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.001,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.001,
+      "ler": 0.016,
+      "ci_lower": 0.008,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.001,
+      "ler": 0.029,
+      "ci_lower": 0.02,
+      "ci_upper": 0.039
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.001,
+      "ler": 0.05,
+      "ci_lower": 0.037475,
+      "ci_upper": 0.064
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.001,
+      "ler": 0.081,
+      "ci_lower": 0.067,
+      "ci_upper": 0.099
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.001,
+      "ler": 0.123,
+      "ci_lower": 0.102,
+      "ci_upper": 0.14252499999999996
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.001,
+      "ler": 0.172,
+      "ci_lower": 0.150475,
+      "ci_upper": 0.194
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.001,
+      "ler": 0.259,
+      "ci_lower": 0.233,
+      "ci_upper": 0.285
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.001,
+      "ler": 0.392,
+      "ci_lower": 0.365,
+      "ci_upper": 0.42
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.001,
+      "ler": 0.531,
+      "ci_lower": 0.503,
+      "ci_upper": 0.559525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.016,
+      "ci_lower": 0.008,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.029,
+      "ci_lower": 0.02,
+      "ci_upper": 0.039
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.05,
+      "ci_lower": 0.037475,
+      "ci_upper": 0.064
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.081,
+      "ci_lower": 0.067,
+      "ci_upper": 0.099
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.123,
+      "ci_lower": 0.102,
+      "ci_upper": 0.14252499999999996
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.172,
+      "ci_lower": 0.150475,
+      "ci_upper": 0.194
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.259,
+      "ci_lower": 0.233,
+      "ci_upper": 0.285
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.392,
+      "ci_lower": 0.365,
+      "ci_upper": 0.42
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.531,
+      "ci_lower": 0.503,
+      "ci_upper": 0.559525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.03952499999999998
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.05,
+      "ci_lower": 0.036,
+      "ci_upper": 0.064
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.082,
+      "ci_lower": 0.067,
+      "ci_upper": 0.09852499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.123,
+      "ci_lower": 0.103,
+      "ci_upper": 0.144
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.173,
+      "ci_lower": 0.152,
+      "ci_upper": 0.196
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.259,
+      "ci_lower": 0.234475,
+      "ci_upper": 0.285
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.392,
+      "ci_lower": 0.365,
+      "ci_upper": 0.423525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.529,
+      "ci_lower": 0.499,
+      "ci_upper": 0.55805
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.025
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.039
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.05,
+      "ci_lower": 0.037475,
+      "ci_upper": 0.06452499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.082,
+      "ci_lower": 0.064,
+      "ci_upper": 0.09852499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.125,
+      "ci_lower": 0.104,
+      "ci_upper": 0.148
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.172,
+      "ci_lower": 0.15,
+      "ci_upper": 0.196
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.261,
+      "ci_lower": 0.234,
+      "ci_upper": 0.286
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.39,
+      "ci_lower": 0.356475,
+      "ci_upper": 0.418
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.531,
+      "ci_lower": 0.501475,
+      "ci_upper": 0.56
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.013524999999999978
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.04
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.051,
+      "ci_lower": 0.038,
+      "ci_upper": 0.065
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.083,
+      "ci_lower": 0.068,
+      "ci_upper": 0.10152499999999998
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.124,
+      "ci_lower": 0.105,
+      "ci_upper": 0.14552499999999996
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.174,
+      "ci_lower": 0.151,
+      "ci_upper": 0.19952499999999998
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.26,
+      "ci_lower": 0.234,
+      "ci_upper": 0.287
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.386,
+      "ci_lower": 0.356,
+      "ci_upper": 0.413
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.529,
+      "ci_lower": 0.497,
+      "ci_upper": 0.560525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.008,
+      "ci_lower": 0.003,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.025
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.038524999999999976
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.053,
+      "ci_lower": 0.041,
+      "ci_upper": 0.068
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.083,
+      "ci_lower": 0.066,
+      "ci_upper": 0.101
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.122,
+      "ci_lower": 0.101,
+      "ci_upper": 0.141
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.178,
+      "ci_lower": 0.153,
+      "ci_upper": 0.202
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.267,
+      "ci_lower": 0.238,
+      "ci_upper": 0.297
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.385,
+      "ci_lower": 0.358,
+      "ci_upper": 0.415
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.535,
+      "ci_lower": 0.509,
+      "ci_upper": 0.566
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.009,
+      "ci_lower": 0.004,
+      "ci_upper": 0.015
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.029,
+      "ci_lower": 0.018475000000000002,
+      "ci_upper": 0.04
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.051,
+      "ci_lower": 0.039,
+      "ci_upper": 0.064
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.082,
+      "ci_lower": 0.06847500000000001,
+      "ci_upper": 0.099
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.124,
+      "ci_lower": 0.104475,
+      "ci_upper": 0.14352499999999996
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.171,
+      "ci_lower": 0.147,
+      "ci_upper": 0.195
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.266,
+      "ci_lower": 0.24,
+      "ci_upper": 0.2910499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.392,
+      "ci_lower": 0.365,
+      "ci_upper": 0.422525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.532,
+      "ci_lower": 0.504,
+      "ci_upper": 0.562
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.009,
+      "ci_lower": 0.004,
+      "ci_upper": 0.015
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.015,
+      "ci_lower": 0.008,
+      "ci_upper": 0.023
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.028,
+      "ci_lower": 0.019,
+      "ci_upper": 0.037
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.051,
+      "ci_lower": 0.037,
+      "ci_upper": 0.065
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.082,
+      "ci_lower": 0.066475,
+      "ci_upper": 0.09852499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.123,
+      "ci_lower": 0.103,
+      "ci_upper": 0.146
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.171,
+      "ci_lower": 0.148,
+      "ci_upper": 0.19204999999999997
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.265,
+      "ci_lower": 0.237,
+      "ci_upper": 0.292
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.396,
+      "ci_lower": 0.365475,
+      "ci_upper": 0.430525
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.535,
+      "ci_lower": 0.504,
+      "ci_upper": 0.5645249999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.008,
+      "ci_lower": 0.004,
+      "ci_upper": 0.014
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.015,
+      "ci_lower": 0.008,
+      "ci_upper": 0.023
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.027,
+      "ci_lower": 0.018,
+      "ci_upper": 0.037
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.051,
+      "ci_lower": 0.039,
+      "ci_upper": 0.065
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.083,
+      "ci_lower": 0.066,
+      "ci_upper": 0.10052499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.122,
+      "ci_lower": 0.101475,
+      "ci_upper": 0.14052499999999998
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.167,
+      "ci_lower": 0.145,
+      "ci_upper": 0.19
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.258,
+      "ci_lower": 0.23147500000000001,
+      "ci_upper": 0.2880499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.399,
+      "ci_lower": 0.365,
+      "ci_upper": 0.432
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.544,
+      "ci_lower": 0.513,
+      "ci_upper": 0.575
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.001,
+      "p_meas": 0.1,
+      "ler": 0.009,
+      "ci_lower": 0.004,
+      "ci_upper": 0.015
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.1,
+      "ler": 0.017,
+      "ci_lower": 0.009475,
+      "ci_upper": 0.026
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.1,
+      "ler": 0.028,
+      "ci_lower": 0.019,
+      "ci_upper": 0.038
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.004641588833612777,
+      "p_meas": 0.1,
+      "ler": 0.051,
+      "ci_lower": 0.036,
+      "ci_upper": 0.06452499999999999
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.007742636826811269,
+      "p_meas": 0.1,
+      "ler": 0.078,
+      "ci_lower": 0.061475,
+      "ci_upper": 0.098
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.01291549665014884,
+      "p_meas": 0.1,
+      "ler": 0.117,
+      "ci_lower": 0.098,
+      "ci_upper": 0.13752499999999998
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.021544346900318832,
+      "p_meas": 0.1,
+      "ler": 0.17,
+      "ci_lower": 0.147,
+      "ci_upper": 0.194
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.03593813663804626,
+      "p_meas": 0.1,
+      "ler": 0.265,
+      "ci_lower": 0.238,
+      "ci_upper": 0.293
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.05994842503189409,
+      "p_meas": 0.1,
+      "ler": 0.394,
+      "ci_lower": 0.364,
+      "ci_upper": 0.422
+    },
+    {
+      "decoder": "MWPM",
+      "p": 0.1,
+      "p_meas": 0.1,
+      "ler": 0.541,
+      "ci_lower": 0.511,
+      "ci_upper": 0.571
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.001,
+      "ler": 0.016,
+      "ci_lower": 0.009,
+      "ci_upper": 0.024
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.001,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.04
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.001,
+      "ler": 0.056,
+      "ci_lower": 0.043,
+      "ci_upper": 0.072
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.001,
+      "ler": 0.084,
+      "ci_lower": 0.068,
+      "ci_upper": 0.102
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.001,
+      "ler": 0.113,
+      "ci_lower": 0.095475,
+      "ci_upper": 0.133
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.001,
+      "ler": 0.17,
+      "ci_lower": 0.147475,
+      "ci_upper": 0.192
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.001,
+      "ler": 0.268,
+      "ci_lower": 0.240475,
+      "ci_upper": 0.296
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.001,
+      "ler": 0.38,
+      "ci_lower": 0.35,
+      "ci_upper": 0.409
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.001,
+      "ler": 0.515,
+      "ci_lower": 0.483,
+      "ci_upper": 0.54505
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.001,
+      "ler": 0.662,
+      "ci_lower": 0.629475,
+      "ci_upper": 0.689
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.017,
+      "ci_lower": 0.009,
+      "ci_upper": 0.025
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.03,
+      "ci_lower": 0.02,
+      "ci_upper": 0.041
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.057,
+      "ci_lower": 0.043,
+      "ci_upper": 0.073
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.085,
+      "ci_lower": 0.07,
+      "ci_upper": 0.103
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.114,
+      "ci_lower": 0.095475,
+      "ci_upper": 0.134
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.171,
+      "ci_lower": 0.149,
+      "ci_upper": 0.194
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.269,
+      "ci_lower": 0.241,
+      "ci_upper": 0.296
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.381,
+      "ci_lower": 0.35,
+      "ci_upper": 0.409
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.515,
+      "ci_lower": 0.483,
+      "ci_upper": 0.54505
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.0016681005372000592,
+      "ler": 0.662,
+      "ci_lower": 0.629475,
+      "ci_upper": 0.689
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.02,
+      "ci_lower": 0.011,
+      "ci_upper": 0.029
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.033,
+      "ci_lower": 0.023,
+      "ci_upper": 0.045
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.06,
+      "ci_lower": 0.046,
+      "ci_upper": 0.074
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.088,
+      "ci_lower": 0.071,
+      "ci_upper": 0.105
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.119,
+      "ci_lower": 0.1,
+      "ci_upper": 0.13952499999999998
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.173,
+      "ci_lower": 0.15,
+      "ci_upper": 0.19752499999999998
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.269,
+      "ci_lower": 0.243,
+      "ci_upper": 0.295525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.379,
+      "ci_lower": 0.349,
+      "ci_upper": 0.408
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.519,
+      "ci_lower": 0.487475,
+      "ci_upper": 0.55
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.0027825594022071257,
+      "ler": 0.662,
+      "ci_lower": 0.631,
+      "ci_upper": 0.694
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.022,
+      "ci_lower": 0.014,
+      "ci_upper": 0.031
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.035,
+      "ci_lower": 0.025,
+      "ci_upper": 0.047
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.062,
+      "ci_lower": 0.047,
+      "ci_upper": 0.079
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.088,
+      "ci_lower": 0.071,
+      "ci_upper": 0.105
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.122,
+      "ci_lower": 0.098,
+      "ci_upper": 0.14252499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.177,
+      "ci_lower": 0.152475,
+      "ci_upper": 0.20004999999999998
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.273,
+      "ci_lower": 0.246475,
+      "ci_upper": 0.297525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.387,
+      "ci_lower": 0.358475,
+      "ci_upper": 0.418
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.508,
+      "ci_lower": 0.477475,
+      "ci_upper": 0.539525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.004641588833612777,
+      "ler": 0.662,
+      "ci_lower": 0.63,
+      "ci_upper": 0.692525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.029,
+      "ci_lower": 0.019,
+      "ci_upper": 0.04
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.042,
+      "ci_lower": 0.03,
+      "ci_upper": 0.055
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.067,
+      "ci_lower": 0.051,
+      "ci_upper": 0.082
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.096,
+      "ci_lower": 0.075,
+      "ci_upper": 0.114
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.127,
+      "ci_lower": 0.107,
+      "ci_upper": 0.149
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.182,
+      "ci_lower": 0.160475,
+      "ci_upper": 0.20552499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.273,
+      "ci_lower": 0.244475,
+      "ci_upper": 0.297525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.386,
+      "ci_lower": 0.355,
+      "ci_upper": 0.416525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.517,
+      "ci_lower": 0.48495,
+      "ci_upper": 0.544525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.007742636826811269,
+      "ler": 0.665,
+      "ci_lower": 0.635,
+      "ci_upper": 0.695525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.042,
+      "ci_lower": 0.029475,
+      "ci_upper": 0.054
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.055,
+      "ci_lower": 0.041,
+      "ci_upper": 0.069
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.079,
+      "ci_lower": 0.061,
+      "ci_upper": 0.095
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.111,
+      "ci_lower": 0.091475,
+      "ci_upper": 0.132
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.136,
+      "ci_lower": 0.11447500000000001,
+      "ci_upper": 0.158
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.189,
+      "ci_lower": 0.166,
+      "ci_upper": 0.20952499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.289,
+      "ci_lower": 0.262475,
+      "ci_upper": 0.317525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.394,
+      "ci_lower": 0.363,
+      "ci_upper": 0.426
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.518,
+      "ci_lower": 0.486475,
+      "ci_upper": 0.549
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.01291549665014884,
+      "ler": 0.667,
+      "ci_lower": 0.639,
+      "ci_upper": 0.695
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.062,
+      "ci_lower": 0.047475,
+      "ci_upper": 0.07652499999999998
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.072,
+      "ci_lower": 0.056,
+      "ci_upper": 0.088
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.092,
+      "ci_lower": 0.074,
+      "ci_upper": 0.109
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.124,
+      "ci_lower": 0.104,
+      "ci_upper": 0.14352499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.146,
+      "ci_lower": 0.124475,
+      "ci_upper": 0.167
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.204,
+      "ci_lower": 0.18,
+      "ci_upper": 0.23152499999999998
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.293,
+      "ci_lower": 0.263,
+      "ci_upper": 0.324
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.402,
+      "ci_lower": 0.37,
+      "ci_upper": 0.431525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.521,
+      "ci_lower": 0.490475,
+      "ci_upper": 0.55
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.021544346900318832,
+      "ler": 0.66,
+      "ci_lower": 0.628425,
+      "ci_upper": 0.69
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.082,
+      "ci_lower": 0.064475,
+      "ci_upper": 0.098
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.094,
+      "ci_lower": 0.077,
+      "ci_upper": 0.11
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.119,
+      "ci_lower": 0.1,
+      "ci_upper": 0.137
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.143,
+      "ci_lower": 0.123,
+      "ci_upper": 0.164
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.162,
+      "ci_lower": 0.141,
+      "ci_upper": 0.186
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.225,
+      "ci_lower": 0.199475,
+      "ci_upper": 0.252525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.316,
+      "ci_lower": 0.28695,
+      "ci_upper": 0.3460499999999999
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.413,
+      "ci_lower": 0.383475,
+      "ci_upper": 0.443525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.524,
+      "ci_lower": 0.492,
+      "ci_upper": 0.551
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.03593813663804626,
+      "ler": 0.649,
+      "ci_lower": 0.618,
+      "ci_upper": 0.674
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.117,
+      "ci_lower": 0.098,
+      "ci_upper": 0.136
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.129,
+      "ci_lower": 0.109,
+      "ci_upper": 0.14752499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.154,
+      "ci_lower": 0.132,
+      "ci_upper": 0.17652499999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.173,
+      "ci_lower": 0.152,
+      "ci_upper": 0.197
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.204,
+      "ci_lower": 0.181,
+      "ci_upper": 0.228
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.252,
+      "ci_lower": 0.223475,
+      "ci_upper": 0.279
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.339,
+      "ci_lower": 0.311,
+      "ci_upper": 0.368
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.418,
+      "ci_lower": 0.384475,
+      "ci_upper": 0.449525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.533,
+      "ci_lower": 0.503,
+      "ci_upper": 0.567
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.05994842503189409,
+      "ler": 0.662,
+      "ci_lower": 0.63495,
+      "ci_upper": 0.693525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.001,
+      "p_meas": 0.1,
+      "ler": 0.189,
+      "ci_lower": 0.165475,
+      "ci_upper": 0.211
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0016681005372000592,
+      "p_meas": 0.1,
+      "ler": 0.196,
+      "ci_lower": 0.172,
+      "ci_upper": 0.218
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.0027825594022071257,
+      "p_meas": 0.1,
+      "ler": 0.217,
+      "ci_lower": 0.192,
+      "ci_upper": 0.24104999999999996
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.004641588833612777,
+      "p_meas": 0.1,
+      "ler": 0.239,
+      "ci_lower": 0.213,
+      "ci_upper": 0.264
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.007742636826811269,
+      "p_meas": 0.1,
+      "ler": 0.25,
+      "ci_lower": 0.222,
+      "ci_upper": 0.275525
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.01291549665014884,
+      "p_meas": 0.1,
+      "ler": 0.281,
+      "ci_lower": 0.256,
+      "ci_upper": 0.308
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.021544346900318832,
+      "p_meas": 0.1,
+      "ler": 0.356,
+      "ci_lower": 0.325475,
+      "ci_upper": 0.383
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.03593813663804626,
+      "p_meas": 0.1,
+      "ler": 0.446,
+      "ci_lower": 0.413,
+      "ci_upper": 0.474
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.05994842503189409,
+      "p_meas": 0.1,
+      "ler": 0.548,
+      "ci_lower": 0.517,
+      "ci_upper": 0.58
+    },
+    {
+      "decoder": "Fixed_HEA_Variational",
+      "p": 0.1,
+      "p_meas": 0.1,
+      "ler": 0.659,
+      "ci_lower": 0.629,
+      "ci_upper": 0.685525
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "online_lag_mean": 42.2,
+  "online_lag_std": 46.84186161970935,
+  "online_steady_ler": 0.07112000000000002,
+  "frozen_lag_mean": 139.8,
+  "frozen_lag_std": 125.59522283908731,
+  "frozen_steady_ler": 0.08476000000000003,
+  "theoretical_lag": 178.71374599618312,
+  "kl_divergence": 0.35742749199236623
+}

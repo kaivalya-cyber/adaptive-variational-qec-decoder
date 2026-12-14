@@ -1,0 +1,17 @@
+{
+  "losses": [
+    0.009845396808266267
+  ],
+  "logical_error_rates": [
+    0.01
+  ],
+  "gradient_norms": [
+    0.1091467663142848
+  ],
+  "learning_rates": [
+    0.01
+  ],
+  "epoch_times": [
+    0.23944807052612305
+  ]
+}
